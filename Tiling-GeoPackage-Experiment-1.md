@@ -54,6 +54,7 @@ Once I have added the 3D models to the CDBX GeoPackage it should be possible to 
 - Support for splitting in multiple GeoPackages with LoD grouping
 - A table for storing glTF models, for referenced 3D models (either only for geo-typical trees, or even the geo-specific buildings as well), and using Related tables extensions to relate the models table to other tables
 - Single glTF models covering a whole tile for geo-specific models
+- Export similar GeoPackages for San Diego CDB
 - Attribution per model within the single tile model. We support this directly in E3D, and I wonder whether glTF2 supports this.
 I know the main thing that a batched 3D model 3D Tile adds in addition to a glTF is a Features Table which does precisely this, so I am not sure whether glTF 2 has this capability built in (i.e. allowing to use a .glb directly rather than a .b3dm).
 - Support for visualizing the dataset including 3D models in our GNOSIS Cartographer client (work required to support CDB consisting of multiple of GeoPackages as a single data source)
