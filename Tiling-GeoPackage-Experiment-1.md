@@ -7,7 +7,7 @@ http://maps.ecere.com/CDBX/X1/
 This first experiment is set up in a single package / "null grouping" mode, i.e. everything stuffed into a single GeoPackage.
 Potentially even the cdb.json could be included inside as metadata (using metadata extension) to make this very portable.
 
-Inside the GeoPackage, all layers are tiled using the GNOSIS Global Grid (using TMS extension -- https://gitlab.com/imagemattersllc/ogc-vtp2/-/blob/master/extensions/14-tile-matrix-set.adoc).
+Inside the GeoPackage, all layers are tiled using the [GNOSIS Global Grid](https://maps.ecere.com/ogcapi/tileMatrixSets/GNOSISGlobalGrid)(using TMS extension -- https://gitlab.com/imagemattersllc/ogc-vtp2/-/blob/master/extensions/14-tile-matrix-set.adoc).
 It includes imagery (as JPG, we just added support for that) and terrain (as GeoTIFF, we also just added support for that, using gridded coverage extension -- http://docs.opengeospatial.org/is/17-066r1/17-066r1.html).
 It also includes some vector layers (Natural and Environmental light features) stored in this experiment using Mapbox Vector Tiles, including points intended to referenced 3D models ("Man-made point features" and "Tree point features").
 The vector tiles extensions are used for this ( https://gitlab.com/imagemattersllc/ogc-vtp2/-/blob/master/extensions/1-vte.adoc, https://gitlab.com/imagemattersllc/ogc-vtp2/-/blob/master/extensions/2-mvte.adoc, https://gitlab.com/imagemattersllc/ogc-vtp2/-/blob/master/extensions/4-vtae.adoc).
