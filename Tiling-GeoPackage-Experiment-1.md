@@ -9,7 +9,7 @@ Potentially even the cdb.json could be included inside as metadata (using metada
 
 Inside the GeoPackage, all layers are tiled using the [GNOSIS Global Grid](https://maps.ecere.com/ogcapi/tileMatrixSets/GNOSISGlobalGrid) (using TMS extension -- https://gitlab.com/imagemattersllc/ogc-vtp2/-/blob/master/extensions/14-tile-matrix-set.adoc).
 It includes imagery (as JPG, we just added support for that) and terrain (as GeoTIFF, we also just added support for that, using gridded coverage extension -- http://docs.opengeospatial.org/is/17-066r1/17-066r1.html).
-It also includes some vector layers (Natural and Environmental light features) stored in this experiment using Mapbox Vector Tiles, including points intended to referenced 3D models ("Man-made point features" and "Tree point features").
+It also includes some vector layers (Natural and Environmental light features) stored in this experiment using Mapbox Vector Tiles, including points intended to reference 3D models ("Man-made point features" and "Tree point features").
 The vector tiles extensions are used for this ( https://gitlab.com/imagemattersllc/ogc-vtp2/-/blob/master/extensions/1-vte.adoc, https://gitlab.com/imagemattersllc/ogc-vtp2/-/blob/master/extensions/2-mvte.adoc, https://gitlab.com/imagemattersllc/ogc-vtp2/-/blob/master/extensions/4-vtae.adoc).
 
 I am planning to add the 3D models in the next experiments -- for geo-specific, both one glTF for a whole tile, as well as individual models to be referenced by the points.
