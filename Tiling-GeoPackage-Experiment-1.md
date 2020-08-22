@@ -1,6 +1,6 @@
 # CDB X Tiling/GeoPackage Experiment #1 (Ecere)
 
-A 1.4 GB GeoPackage of the Camp Pendleton sample CDB from Presagis, along with an accompanying `cdb.json` can be found at:
+A 1.4 GB GeoPackage of the Camp Pendleton sample CDB from Presagis (originally used in OGC Testbed 13), along with an accompanying `cdb.json` can be found at:
 
 http://maps.ecere.com/CDBX/X1/
 
