@@ -28,7 +28,7 @@ To some extent, this demonstrates that even though the data is tiled, this layou
 
 ## Visualization
 
-We can currently visualize this CDB XGeoPackage elevation and imagery directly in our 3D visualization tool (albeit with a few glitches at the moment at terrain tile edges).
+We can currently visualize this CDB X/GeoPackage elevation and imagery directly in our 3D visualization tool (albeit with a few glitches at the moment at terrain tile edges).
 
 ![](http://ecere.com/tmp/cdbx1.jpg)
 
