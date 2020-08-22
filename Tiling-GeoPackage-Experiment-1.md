@@ -32,7 +32,7 @@ We can currently visualize this CDB XGeoPackage elevation and imagery directly i
 
 ![](http://ecere.com/tmp/cdbx1.jpg)
 
-Cesium JS / 3D Tiles demo
+## Cesium JS / 3D Tiles demo
 
 If you head over to https://sandcastle.cesium.com/ and copy/paste the following 4 lines of JS code:
 
