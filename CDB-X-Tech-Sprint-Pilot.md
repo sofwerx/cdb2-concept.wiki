@@ -10,4 +10,4 @@
 # Experiments
 
 - [Ecere Tiling/GeoPackage Experiment #1](https://github.com/sofwerx/cdb2-concept/wiki/Tiling-GeoPackage-Experiment-1)
-- [Top Level Integration / Change / Metadata Analysis Experiment](https://github.com/sofwerx/cdb2-eng-report/blob/CDB2_Experiments/Experiments/Integration_Change_Metadata_Analysis/Integration%20Analysis.adoc)
+- [Top Level Integration / Change / Metadata Analysis Experiment -- currently in development](https://github.com/sofwerx/cdb2-eng-report/blob/CDB2_Experiments/Experiments/Integration_Change_Metadata_Analysis/Integration%20Analysis.adoc)
