@@ -15,6 +15,6 @@
 
 # Experiments/Prototypes
 
-- [Ecere Tiling/GeoPackage Experiment #1](https://github.com/sofwerx/cdb2-concept/wiki/Tiling-GeoPackage-Experiment-1)
-- [Top Level Integration / Change / Metadata Analysis Experiment -- currently in development](https://github.com/sofwerx/cdb2-eng-report/blob/CDB2_Experiments/Experiments/Integration_Change_Metadata_Analysis/Integration%20Analysis.adoc)
--[3D Models Prototype](https://github.com/sofwerx/cdb2-concept/tree/3Dmodels_prototype/3Dmodel_Prototype)
+*[Ecere Tiling/GeoPackage Experiment #1](https://github.com/sofwerx/cdb2-concept/wiki/Tiling-GeoPackage-Experiment-1)
+*[Top Level Integration / Change / Metadata Analysis Experiment -- currently in development](https://github.com/sofwerx/cdb2-eng-report/blob/CDB2_Experiments/Experiments/Integration_Change_Metadata_Analysis/Integration%20Analysis.adoc)
+*[3D Models Prototype](https://github.com/sofwerx/cdb2-concept/tree/3Dmodels_prototype/3Dmodel_Prototype)
