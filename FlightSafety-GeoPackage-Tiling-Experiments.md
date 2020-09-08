@@ -3,6 +3,7 @@
 ## Setup
 The data used for these experiments are primarily freely available, and include the following
 * Blue Marble (NASA) that was georeferenced using GDAL - https://visibleearth.nasa.gov/collection/1484/blue-marble
+* The high resolution inset is from USGS downloads of Central Park in New York City
 
 ### Tiling Scheme
 The tiling scheme uses the [GNOSIS Global Grid](https://maps.ecere.com/ogcapi/tileMatrixSets/GNOSISGlobalGrid) (using TMS extension -- https://gitlab.com/imagemattersllc/ogc-vtp2/-/blob/master/extensions/14-tile-matrix-set.adoc).  We are using the same type of json file that Ecere is using in their experiment.
@@ -30,7 +31,7 @@ https://drive.google.com/drive/folders/1zfdBnAHpf9McLTbaJotdKGR_tXQad4dy?usp=sha
 This experiment is to further test the limits of the LOD grouping and directory organization.  It will be the World CDB X from experiment 1 with a small higher resolution inset of imagery.
 
 ### Processing
-TBD
+Same processing as experiment 1, but with an LOD grouping of 6 (thought during our planning to be ideal balancing size and number of sub-directories.  The maximum LOD for this experiment is 16 (60cm)
 
 ### Data Location
 TBD
