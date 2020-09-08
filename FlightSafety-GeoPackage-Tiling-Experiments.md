@@ -23,7 +23,7 @@ This experiment is to show how the top levels of the tiling scheme work, to show
 This experiment uses the NASA Blue Marble imagery to approximate world-wide imagery at a high level.  This provides 7 levels of detail of data (L0 to L6).  Normally, the GeoPackage files should be larger for efficient use, but to show the LOD groupings, only 4 LODs are grouped together.  Also, the imagery is stored as Jpeg, so that tools can view the imagery easier.  We originally were creating Jpeg2000 files, but it was harder to check the results in a tool like "DB Browser for SQLite".
 
 ### Data Location
-TBD
+https://drive.google.com/drive/folders/1zfdBnAHpf9McLTbaJotdKGR_tXQad4dy?usp=sharing
 
 ## Observations
 * The file names and directory names are pretty hard to read and understand by looking at the files. But since the tiles are rarely on a "geocell" boundary, their might not be a good naming scheme.
