@@ -28,7 +28,7 @@ Compressed 7-zip file at:  https://drive.google.com/drive/folders/1zfdBnAHpf9McL
 
 ## Experiment 2
 ### Purpose of Experiment
-This experiment is to further test the limits of the LOD grouping and directory organization.  It will be the World CDB X from experiment 1 with a small higher resolution inset of imagery.  Added was some 15m data at LOD level 12 covering New York City, and some higher resolution data covering Central Park on Manhattan Island at LOD level 16.
+This experiment is to further test the limits of the LOD grouping and directory organization.  It will be the World CDB X from experiment 1 with a small higher resolution inset of imagery.  Added was some 15m data at LOD level 12 covering New York City, and 2 ft imagery covering Central Park on Manhattan Island at LOD level 16.
 
 ### Processing
 Same processing as experiment 1, but with an LOD grouping of 6 (thought during our planning to be ideal balancing size and number of sub-directories ( (2^6)^2 = 4096 maximum directories within one folder).  The maximum LOD for this experiment is 16 (60cm).  To find the highest resolution data, look at file CDBX_highres\Imagery\L0_R0_C1\L5_R17_C37\L11_R1120_C2412\Imagery_L11_L16_R1120_C2412.gpkg.  The data size for this experiment is almost 1.5 GB.
