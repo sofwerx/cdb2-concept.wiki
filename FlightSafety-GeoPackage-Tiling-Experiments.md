@@ -25,6 +25,16 @@ This experiment uses the NASA Blue Marble imagery to approximate world-wide imag
 ### Data Location
 https://drive.google.com/drive/folders/1zfdBnAHpf9McLTbaJotdKGR_tXQad4dy?usp=sharing
 
+## Experiment 2
+### Purpose of Experiment
+This experiment is to further test the limits of the LOD grouping and directory organization.  It will be the World CDB X from experiment 1 with a small higher resolution inset of imagery.
+
+### Processing
+TBD
+
+### Data Location
+TBD
+
 ## Observations
 * The file names and directory names are pretty hard to read and understand by looking at the files. But since the tiles are rarely on a "geocell" boundary, their might not be a good naming scheme.
 * Creating the LOD groupings based on the highest LOD of data makes it difficult to add data of a higher resolution later on.  It might also make it harder to create "Versions" of the data that have been updated.
