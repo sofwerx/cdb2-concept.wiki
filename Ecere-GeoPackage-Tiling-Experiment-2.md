@@ -54,6 +54,8 @@ Like for the server however the split geopackages are not yet unified as a singl
 
 If you head over to https://sandcastle.cesium.com/ and copy/paste the following 4 lines of JS code:
 
+![](http://ecere.com/tmp/SanDiegoCesium.png)
+
 ```js
 var worldTerrain = Cesium.createWorldTerrain({requestWaterMask: true, requestVertexNormals: true, });
 var viewer = new Cesium.Viewer("cesiumContainer", { terrainProvider: worldTerrain });
