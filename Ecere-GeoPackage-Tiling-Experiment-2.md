@@ -43,7 +43,7 @@ To some extent, this demonstrates that even though the data is tiled, this layou
 At this address: https://maps.ecere.com/ogcapi/collections/SanDiegoLayers
 
 You can directly access the prototype CDB X split GeoPackages.
-However at this point, our map server and visualization client do not present this as a unified data source, so instead the tiles structure and individual browsers are individually accessible.
+However at this point, our map server and visualization client do not present this as a unified data source, so instead the tiles structure and individual GeoPackages are individually accessible.
 
 ## Visualization
 
