@@ -1,5 +1,7 @@
 # CDB X Tiling/GeoPackage Experiment #1 (Ecere)
 
+#### NOTE: The Camp Pendleton OGC API end-point and CDB X GeoPackages were put offline due to redistribution limitations of the data. Please see Experiment 2 using San Diego CDB data instead.
+
 A 1.4 GB GeoPackage of the Camp Pendleton sample CDB from Presagis (originally used in OGC Testbed 13), along with an accompanying `cdb.json` can be found at:
 
 http://maps.ecere.com/CDBX/X1/
