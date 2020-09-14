@@ -37,12 +37,12 @@ For the geo-specific / one glTF for the whole tile, the glTF could potentially b
 
 At this address: http://maps.ecere.com/ogcapi/collections/SanDiegoCDB
 
-You can directly access the San Diego CDB data from our GNOSIS data store through our GNOSIS Map Server, including rendering maps, downloading coverages, accessing as tiles in different tiling schemes, accessing individual vector features, retrieving them as (re-merged) GeoJSON, visualizing them on GeoJSON.io and so on.
+you can directly access the San Diego CDB data from our GNOSIS data store through our GNOSIS Map Server, including rendering maps, downloading coverages, accessing as tiles in different tiling schemes, accessing individual vector features, retrieving them as (re-merged) GeoJSON, visualizing them on GeoJSON.io and so on.
 To some extent, this demonstrates that even though the data is tiled, this layout actually supports a wide range of use cases.
 
 At this address: https://maps.ecere.com/ogcapi/collections/SanDiegoLayers
 
-You can directly access the prototype CDB X split GeoPackages.
+you can directly access the prototype CDB X split GeoPackages.
 However at this point, our map server and visualization client do not present this as a unified data source, so instead the tiles structure and individual GeoPackages are individually accessible.
 
 ## Visualization
@@ -52,9 +52,9 @@ Like for the server however the split geopackages are not yet unified as a singl
 
 ## Cesium JS / 3D Tiles demo
 
-If you head over to https://sandcastle.cesium.com/ and copy/paste the following 4 lines of JS code:
-
 ![](http://ecere.com/tmp/SanDiegoCesium.png)
+
+If you head over to https://sandcastle.cesium.com/ and copy/paste the following 4 lines of JS code:
 
 ```js
 var worldTerrain = Cesium.createWorldTerrain({requestWaterMask: true, requestVertexNormals: true, });
