@@ -18,7 +18,7 @@ Each top level tile is within a directory that encodes the LOD, the row (rows ar
 
 ### Directory and File Naming Example
 This is an example of how the first two experiments are structured.  Top CDB directory:
-![](https://drive.google.com/file/d/1tJxSigLGDWAmww5JRbnIrcnvtrIyk18f/view?usp=sharing)
+![](https://raw.githubusercontent.com/ryanfranz/ImagesUpload/master/topdir.JPG)
 
 Within the Imagery layer, there are 8 sub-directories to represent the 8 tiles at the lowest LOD in the world.
 ![Image](https://drive.google.com/file/d/1eawY_nSfj7sqQR6xUHcS7GipBHSUjFIe/view?usp=sharing)
