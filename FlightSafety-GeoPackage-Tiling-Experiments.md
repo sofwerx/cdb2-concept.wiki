@@ -18,15 +18,19 @@ Each top level tile is within a directory that encodes the LOD, the row (rows ar
 
 ### Directory and File Naming Example
 This is an example of how the first two experiments are structured.  Top CDB directory:
+
 ![](https://raw.githubusercontent.com/ryanfranz/ImagesUpload/master/topdir.JPG)
 
 Within the Imagery layer, there are 8 sub-directories to represent the 8 tiles at the lowest LOD in the world.
+
 ![Image](https://raw.githubusercontent.com/ryanfranz/ImagesUpload/master/topTiles.JPG)
 
 Within each top tile directory, there is a single GeoPackage containing a range of LODs, and all the subdirectories that further refine this area (provided that the CDB was not built with all the LODs in a single GeoPackage).  In this example, the next level of directories starts at LOD 3.  The maximum number of subdirectories are capped by the number of LODs grouped into a single GeoPackage (2^grouping^2).
+
 ![Image](https://raw.githubusercontent.com/ryanfranz/ImagesUpload/master/level0.JPG)
 
 At the leaf level, there is a single GeoPackage.  We might rework this to skip the last directory level in this case, to limit the number of directories.
+
 ![Image](https://raw.githubusercontent.com/ryanfranz/ImagesUpload/master/level3.JPG)
 
 ## Experiment 1
