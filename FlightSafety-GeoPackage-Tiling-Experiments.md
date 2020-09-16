@@ -21,13 +21,13 @@ This is an example of how the first two experiments are structured.  Top CDB dir
 ![](https://drive.google.com/file/d/1tJxSigLGDWAmww5JRbnIrcnvtrIyk18f/view?usp=sharing)
 
 Within the Imagery layer, there are 8 sub-directories to represent the 8 tiles at the lowest LOD in the world.
-https://drive.google.com/file/d/1eawY_nSfj7sqQR6xUHcS7GipBHSUjFIe/view?usp=sharing
+![Image](https://drive.google.com/file/d/1eawY_nSfj7sqQR6xUHcS7GipBHSUjFIe/view?usp=sharing)
 
 Within each top tile directory, there is a single GeoPackage containing a range of LODs, and all the subdirectories that further refine this area (provided that the CDB was not built with all the LODs in a single GeoPackage).  In this example, the next level of directories starts at LOD 3.  The maximum number of subdirectories are capped by the number of LODs grouped into a single GeoPackage (2^grouping^2)
-https://drive.google.com/file/d/1gauJiPgCgKjko4kSvMvsQ2NT3K3zz9wk/view?usp=sharing
+![Image](https://drive.google.com/file/d/1gauJiPgCgKjko4kSvMvsQ2NT3K3zz9wk/view?usp=sharing)
 
 At the leaf level, there is a single GeoPackage.  We might rework this to skip the last directory level in this case, to limit the number of directories.
-https://drive.google.com/file/d/1wQaemM4e8XY8E2OQyiTj8e6Vtseexs-y/view?usp=sharing
+![Image](https://drive.google.com/file/d/1wQaemM4e8XY8E2OQyiTj8e6Vtseexs-y/view?usp=sharing)
 
 ## Experiment 1
 ### Purpose of Experiment
