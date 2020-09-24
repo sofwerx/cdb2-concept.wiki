@@ -6,7 +6,10 @@
    is to download and install 7Zip; then select all four zip files (with the final extensions .001 through .004) in Windows Explorer, Right-Click; select 
    7Zip and
    the location to which you wish to Extract (and put back together) the multi-part Zip file distribution.
-* [Large Vector GeoPackage for Performance Testing](http://cdb.cognitics.net/osm-to-CDB.7z) - Currently contains road vectors downloaded from OSM with a very generic CDB translation.  To be used for performance testing of a large vector GeoPackage.
+* Large Vector GeoPackages for Performance Testing - Downloaded from OSM with a very generic CDB translation.  To be used for performance testing of a large vector GeoPackage.
+[World Roads](http://cdb.cognitics.net/testdata/osm-roads-to-CDB.7z)
+[US Hydro](http://cdb.cognitics.net/testdata/osm-hydro-to-CDB.7z)
+[US Point Buildings](http://cdb.cognitics.net/testdata/osm-bldg-to-CDB.7z)
 
 # Miro Boards
 * [CDB2 Use Cases & Core Concepts](https://miro.com/app/board/o9J_kqG1Jw0=/) (Tracey, owner)
