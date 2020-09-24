@@ -66,7 +66,7 @@ The directory structure was changed from having each GeoPackage within a directo
 
 ![Top GeoPackage Level](https://raw.githubusercontent.com/ryanfranz/ImagesUpload/master/topTilesNew.JPG)
 ![Mid-level directory structure](https://raw.githubusercontent.com/ryanfranz/ImagesUpload/master/level0New.JPG)
-![Leaf directory structure](https://raw.githubusercontent.com/ryanfranz/ImagesUpload/master/level3New.JPG)
+![Leaf directory structure](https://raw.githubusercontent.com/ryanfranz/ImagesUpload/master/level4New.JPG)
 
 ### Processing
 This experiment uses the NASA Blue Marble imagery as world-wide imagery and USGS GTOPO30 elevation data.  This provides 7 levels of detail of data (L0 to L6).  Normally, the GeoPackage files should be larger for efficient use, but to show the LOD groupings, only 3 LODs are grouped together.  The imagery is stored as Jpeg, so that SQLite tools can view the imagery easier, and the elevation is stored as 32-bit floating point GeoTiff files.  The uncompressed data size for this experiment is around 3.05 GB.
