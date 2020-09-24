@@ -53,6 +53,27 @@ Same processing as experiment 1, but with an LOD grouping of 6 (thought during o
 ### Data Location
 Compressed 7-zip file at:  https://drive.google.com/drive/folders/1zKuu0oQy3K5oKestuPIvL-BRiSPn9oaO?usp=sharing
 
+## Experiment 3
+### Purpose of Experiment
+This experiment contains two different tiled layers, Imagery and Elevation.  Goals for this experiment:
+* There are two different tiled layers, Imagery and Elevation
+* The data coverage is world-wide, containing 1000m resolution imagery and elevation.
+* The directory structure was reworked to reduce the number of directories produced so that it is no longer a 1-to-1 file to directory ratio.  To copy over a section of the world, one would need to copy both the GeoPackage and the directory with similar names
+* The GeoPackage files were renamed to be *lod_row_col_endlod*.gpkg, to keep the lod/row/column triplet together.  For example, Imagery_L4_R9_C6_L6.gpkg
+
+### Updated Directory Structure
+The directory structure was changed from having each GeoPackage within a directory of the same name (yielding a 1:1 ratio of files to directories), to having a finer resolution GeoPackage in a directory with the coarser tile name.  If there is even finer/higher resolution data beyond this GeoPackage, it will be found in a directory at the same level as the GeoPackage with the tile name that matches most of the GeoPackage filename (except for the end lod value).  Pictures of the structure below:
+
+![Top GeoPackage Level](https://raw.githubusercontent.com/ryanfranz/ImagesUpload/master/topTilesNew.JPG)
+![Mid-level directory structure](https://raw.githubusercontent.com/ryanfranz/ImagesUpload/master/level0New.JPG)
+![Leaf directory structure](https://raw.githubusercontent.com/ryanfranz/ImagesUpload/master/level3New.JPG)
+
+### Processing
+This experiment uses the NASA Blue Marble imagery as world-wide imagery and USGS GTOPO30 elevation data.  This provides 7 levels of detail of data (L0 to L6).  Normally, the GeoPackage files should be larger for efficient use, but to show the LOD groupings, only 3 LODs are grouped together.  The imagery is stored as Jpeg, so that SQLite tools can view the imagery easier, and the elevation is stored as 32-bit floating point GeoTiff files.  The uncompressed data size for this experiment is around 3.05 GB.
+
+### Data Location
+Compressed 7-zip file at:  https://drive.google.com/drive/folders/1XpljPt_TrqqxsgcWaxLhi9C1qLE0nI32?usp=sharing
+
 ## Observations
 * The file names and directory names are pretty hard to read and understand by looking at the files. But since the tiles are rarely on a "geocell" boundary, their might not be a good naming scheme.
 * Creating the LOD groupings based on the highest LOD of data makes it difficult to add data of a higher resolution later on.  It might also make it harder to create "Versions" of the data that have been updated.
