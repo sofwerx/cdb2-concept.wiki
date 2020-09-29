@@ -53,7 +53,7 @@ Same processing as experiment 1, but with an LOD grouping of 6 (thought during o
 ### Data Location
 Compressed 7-zip file at:  https://drive.google.com/drive/folders/1zKuu0oQy3K5oKestuPIvL-BRiSPn9oaO?usp=sharing
 
-## Experiment 3
+## Experiments 3 and 4
 ### Purpose of Experiment
 This experiment contains two different tiled layers, Imagery and Elevation.  Goals for this experiment:
 * There are two different tiled layers, Imagery and Elevation
@@ -71,11 +71,16 @@ The directory structure was changed from having each GeoPackage within a directo
 ### Processing
 This experiment uses the NASA Blue Marble imagery as world-wide imagery and USGS GTOPO30 elevation data.  This provides 7 levels of detail of data (L0 to L6).  Normally, the GeoPackage files should be larger for efficient use, but to show the LOD groupings, only 3 LODs are grouped together.  The imagery is stored as Jpeg, so that SQLite tools can view the imagery easier, and the elevation is stored as 32-bit floating point GeoTiff files.  The uncompressed data size for this experiment is around 3.05 GB.
 
+For experiment 3, the imagery and elevation layers were built into different GeoPackages and different directory structures.  For experiment 4, the imagery and elevation were combined into a single set of GeoPackages and directories while keeping the LOD grouping.
+
 ### Data Location
-Compressed 7-zip file at:  https://drive.google.com/drive/folders/1XpljPt_TrqqxsgcWaxLhi9C1qLE0nI32?usp=sharing
+Experiment 3 compressed 7-zip file at:  https://drive.google.com/drive/folders/1XpljPt_TrqqxsgcWaxLhi9C1qLE0nI32?usp=sharing
+
+Experiment 4 compressed 7-zip file at:  https://drive.google.com/drive/folders/1ipgsWaQmy2GWfUwnKVffJwggm6rXKcRj?usp=sharing
 
 ## Observations
 * The file names and directory names are pretty hard to read and understand by looking at the files. But since the tiles are rarely on a "geocell" boundary, their might not be a good naming scheme.
 * Creating the LOD groupings based on the highest LOD of data makes it difficult to add data of a higher resolution later on.  It might also make it harder to create "Versions" of the data that have been updated.
 * There are a lot of directories created with this tiling and naming scheme.  In general, there is a 1-to-1 ratio of files to directories, and directories seem to be more work for an OS to create/modify/delete.
 * Official GeoPackage standards are pretty rigid for raster data.  Tiles support a very limited set of raster types (PNG or JPG), and the coverage extension supports only 16-bit PNG or 32-bit float GeoTiff.  Current OGC CDB 1.1 supports data types of 8-bit unsigned, 8/16/32 bit signed, and 32-bit floating point data types, with CDB 1.2 adding the capability to support Tiff bilevel images (1-bit).
+* Do we need the extra flexibility of putting different layers in different directory structures (and thus different GeoPackage files)?
