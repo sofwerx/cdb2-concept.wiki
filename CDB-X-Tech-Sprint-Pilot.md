@@ -24,7 +24,6 @@
 * [Ecere Tiling/GeoPackage Experiment #1](https://github.com/sofwerx/cdb2-concept/wiki/Ecere-GeoPackage-Tiling-Experiment-1)
 * [Ecere Tiling/GeoPackage Experiment #2](https://github.com/sofwerx/cdb2-concept/wiki/Ecere-GeoPackage-Tiling-Experiment-2)
 * [FlightSafety GeoPackage Tiling Experiments](https://github.com/sofwerx/cdb2-concept/wiki/FlightSafety-GeoPackage-Tiling-Experiments)
-* 
 * [3D Models Prototype](https://github.com/sofwerx/cdb2-concept/tree/3Dmodels_prototype/3Dmodel_Prototype)
 
 # Background / References / Discussion Documents
