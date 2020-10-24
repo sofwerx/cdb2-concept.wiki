@@ -111,7 +111,7 @@ id  name   width  height  format  texture
 
 As a draft GeoPackage extension for 3D models is being defined, rows are added to the `gpkgext_extensions` table to identify all tables set up for this extension.
 
-For all of these tables, the `extension_name` is configured to be `ecere_3d_models`, and definition `http://github.com/ecere/gpkgext-3dmodels`, and the `scope` `read-write`.
+For all of these tables, the `extension_name` is configured to be `ecere_3d_models`, and definition http://github.com/ecere/gpkgext-3dmodels, and the `scope` `read-write`.
 
 The tables registered with this extension are: 
 
