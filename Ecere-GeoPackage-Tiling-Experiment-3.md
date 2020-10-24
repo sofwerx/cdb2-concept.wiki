@@ -30,11 +30,58 @@ The related table extension could be used to relate the `model::id` of the attri
 In this approach, a single model covers a whole tile, batching all 3D models from the data layer found within that tile, and is stored in a tiles table much like raster or vector tiles (as a glTF blob in the `tile_data` field). This approach works best for geo-specific models.
 It is closer to the 3D Tiles / One World Terrain approach, and could potentially also combine both 3D Terrain and 3D Models (though ideally keeping them as distinct nodes within the model). Such an approach may facilitate transition between CDBX and OWT.
 
-Because GeoPackage does not define a generic mechanism to specify the encoding of `tile_data` (it has previously been suggested that this would be a good field to add to the `gpkg_contents` table), the encoding of the 3D model must be deducted from the content of the blob. Fortunately, both glTF and E3D feature a header signature which facilitates this.
+Because GeoPackage does not define a generic mechanism to specify the encoding of `tile_data` (it has previously been suggested that this would be a good field to add to the `gpkg_contents` table), the encoding of the 3D model must be deducted from the content of the blob. Fortunately, both glTF and E3D feature a header signature which facilitates this. The `3d-models` type is introduced to specify in the `data_type` column of the `gpkg_contents` table.
 
 The translation origin of the model, as well as its orientation, is implied from the center of the tile (from the tile matrix / tile matrix set) for which it defined. The model is defined in the 3D cartesian space where (0, 0, 0) lies at that center, and oriented so that by default it appears upright with its X axis pointing due East, its Z axis pointing North, and its Y axis pointing away from the center of the Earth.
 
 The height of the individual features (e.g. buildings) within the batched models tile models has already been adjusted match the elevation model. However, each separate feature from CDB is encoded in the model as a separate node to facilitate re-adjusting it to new elevation.
+
+## Textures table
+
+The textures table has the following fields:
+
+- id (integer primary key)
+- name: The filename used in the model to refer to the texture
+- width: width of the texture
+- height: height of the texture
+- format: e.g. "png"
+- texture: blob containing the texture data
+
+The combination of name, width, height and format must be unique.
+
+The following SQL statement is used to create the table:
+
+```sql
+CREATE TABLE gpkgext_textures (
+   id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+   name TEXT NOT NULL,
+   width INTEGER NOT NULL,
+   height INTEGER NOT NULL,
+   format TEXT NOT NULL,
+   texture BLOB,
+   CONSTRAINT unique_textures UNIQUE(name, width, height, format));
+```
+
+```
+id  name   width  height  format  texture
+--  -----  -----  ------  ------  -------
+1   1.png  512    512     png     �PNG
+2   1.png  256    256     png     �PNG
+3   2.png  512    512     png     �PNG
+4   2.png  256    256     png     �PNG
+```
+
+## 3D Models Extension
+
+As a draft GeoPackage extension for 3D models is being defined, rows are added to the `gpkgext_extensions` table to identify all tables set up for this extension.
+
+For all of these tables, the `extension_name` is configured to be `ecere_3d_models`, and definition `http://github.com/ecere/gpkgext-3dmodels`, and the `scope` `read-write`.
+
+The tables registered with this extension are: 
+
+- `gpkgext_3d_models` (only used for the reference points approach A)
+- the individual tiles tables for batched 3D models for approach B)
+- `gpkgext_textures` for shared textures
 
 ## Data results
 
