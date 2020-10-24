@@ -21,7 +21,7 @@
 
 # Experiments/Prototypes
 
-* [Ecere Tiling/GeoPackage Experiment #1](https://github.com/sofwerx/cdb2-concept/wiki/Ecere-GeoPackage-Tiling-Experiment-1) (CampPendleton CDB / single GeoPackage -- results no longer available)
+* [Ecere Tiling/GeoPackage Experiment #1](https://github.com/sofwerx/cdb2-concept/wiki/Ecere-GeoPackage-Tiling-Experiment-1) (Camp Pendleton CDB / single GeoPackage -- results no longer available)
 * [Ecere Tiling/GeoPackage Experiment #2](https://github.com/sofwerx/cdb2-concept/wiki/Ecere-GeoPackage-Tiling-Experiment-2) (San Diego CDB / multiple GeoPackages for large tiles / LOD Grouping)
 * [Ecere Tiling/GeoPackage Experiment #3](https://github.com/sofwerx/cdb2-concept/wiki/Ecere-GeoPackage-Tiling-Experiment-3) (San Diego CDB / 3D Models)
 * [FlightSafety GeoPackage Tiling Experiments](https://github.com/sofwerx/cdb2-concept/wiki/FlightSafety-GeoPackage-Tiling-Experiments)
