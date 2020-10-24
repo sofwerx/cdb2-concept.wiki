@@ -1,9 +1,9 @@
 # CDB X Tiling/GeoPackage Experiments set #3 (Ecere)
 
-In this third set of experiments, a table of 3D models was added to the GeoPackages, as well as a table of textures used by those models.
+In this third set of experiments, a 3D models were added to the GeoPackages, as well as a table of textures used by those models.
 Two variations were produced:
 
-- A) one where 3D models are referenced by tiled vector data (points),
+- A) one where 3D models are individually stored in a single table, and referenced and placed by tiled vector data (points),
 - B) and another where batched 3D models are the content of the tiles.
 
 Both variations, as well as the tiled elevation, imagery and vector layers produced in previous experiments, are available in the links provided below.
