@@ -1,0 +1,169 @@
+# CDB X Tiling/GeoPackage Experiments set #3 (Ecere)
+
+In this third set of experiments, a table of 3D Models was added to the GeoPackages, as well as a table of textures used by those models.
+Two variations were produced:
+
+- A) one where 3D models are referenced by tiled vector data (points),
+- B) and another where batched 3D models are the content of the tiles.
+
+Both variations, as well as the tiled elevation, imagery and vector layers produced in previous experiments, are available in the links provided below.
+
+## A) Referenced 3D models with placement information
+
+In this approach, a single table per GeoPackage (`gpkgext_3d_models`) is used to define one model per row, in a blob within the `model` field.
+A `format` field allows to specify the format. Both glTF and E3D have been used in the experiments.
+The `name` field allows to specify a name for the model, andt the `lod` field can optionally be used to distinguish between multiple level of details for the model, or left NULL if only a single version exists. The combination of `name`, `lod` and `format` must must be unique.
+
+The `model::id` field of the attributes table for the 3D models referencing points (which would also contain the point geometry in a non-tiled approach) references the `id` (primary key) of the `gpkgext_3d_models` table.
+The attributes table may also contain additional fields for scaling and orienting the models:
+
+- `model::scale`; or `model::scaleX`, `model::scaleY` and `model::scaleZ` for non-uniform scaling
+- `model::yaw`, `model::pitch` and `model::roll`
+
+These attributes duplicate the CDB fields `AO1`, `SCALx`, `SCALy`, `SCALz` (and in a sense `MODL` as well), but are intended to be defined in a non-CDB specific manner within a generic 3D Models extension for GeoPackage.
+
+For the case of points referencing the 3D models (best suited for geo-typical), those glTF files would be stored in a single 3D models table, as well as a textures table (if the models share rather than embed textures).
+The related table extension could be used to relate the `model::id` of the attributes table with the `id` of the `gpkgext_3d_models` table.
+
+## B) Batched 3D models as tile payload
+
+In this approach, a single model covers a whole tile, batching all 3D models from the data layer found within that tile, and is stored in a tiles table much like raster or vector tiles (as a glTF blob in the `tile_data` field). This approach works best for geo-specific models.
+It is closer to the 3D Tiles / One World Terrain approach, and could potentially also combine both 3D Terrain and 3D Models (though ideally keeping them as distinct nodes within the model). Such an approach may facilitate transition between CDBX and OWT.
+
+Because GeoPackage does not define a generic mechanism to specify the encoding of `tile_data` (it has previously been suggested that this would be a good field to add to the `gpkg_contents` table), the encoding of the 3D model must be deducted from the content of the blob. Fortunately, both glTF and E3D feature a header signature which facilitates this.
+
+The translation origin of the model, as well as its orientation, is implied from the center of the tile (from the tile matrix / tile matrix set) for which it defined. The model is defined in the 3D cartesian space where (0, 0, 0) lies at that center, and oriented so that by default it appears upright with its X axis pointing due East, its Z axis pointing North, and its Y axis pointing away from the center of the Earth.
+
+The height of the individual features (e.g. buildings) within the batched models tile models has already been adjusted match the elevation model. However, each separate feature from CDB is encoded in the model as a separate node to facilitate re-adjusting it to new elevation.
+
+## Data results
+
+### As separate layers
+
+[Top-level _cdb.json_ index](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/cdb.json)
+
+[Elevation](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/Elevation/)
+
+Imagery:
+
+[Full resolution global coverage (for one particular month) of the NASA Visible Earth Blue Marble](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/BlueMarble/)
+
+[Medium resolution imagery](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/ImageryL7/)
+
+[High resolution imagery](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/ImageryL9/)
+
+Vector data (tiled, using Mapbox Vector Tiles):
+
+[Hydrography](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/Hydrography.gpkg)
+
+[Roads](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/Roads.gpkg)
+
+Vector data (tiled, using GNOSIS Map Tiles):
+
+[Hydrography]()
+
+[Roads]()
+
+3D Models (reference points):
+
+[Buildings](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/Buildings.gpkg)
+
+[Trees](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/Trees.gpkg)
+
+[Coronado Bridge]()
+
+More compact GNOSIS Map Tiles / E3D versions of the referenced 3D models:
+
+[Buildings (GNOSIS Map Tiles / E3D)]()
+
+[Trees (GNOSIS Map Tiles / E3D)]()
+
+[Coronado Bridge (GNOSIS Map Tiles / E3D)]()
+
+Batched 3D Models tiles (glTF):
+
+[Buildings (glTF / batched 3D models tiles)]()
+
+[Trees (glTF / batched 3D models tiles)]()
+
+[Coronado Bridge (glTF / batched 3D models tiles)]()
+
+### Single GeoPackage
+
+This one GeoPackage containing the whole San Diego CDB data (excluding Blue Marble and batched 3D models):
+
+[Complete San Diego CDB X - _cdb.json_ index]()
+
+[Complete San Diego CDB X - GeoPackage]()
+
+_(Links to be added/updated after data set up on hosting space provided by OGC)_
+
+## OGC API access demo
+
+At this address: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB
+
+the San Diego CDB data from the GNOSIS data store can be access directly through the GNOSIS Map Server, including rendering maps, downloading coverages, accessing as tiles in different tiling schemes, accessing individual vector features, retrieving them as (re-merged) GeoJSON, visualizing them on GeoJSON.io and so on.
+To some extent, this demonstrates that even though the data is tiled, this layout actually supports a wide range of use cases.
+
+At this address: https://maps.ecere.com/ogcapi/collections/SanDiegoLayers
+
+the prototype CDB X split GeoPackages can be accessed directly .
+However at this point, the map server and visualization client do not present this as a unified data source, so instead the tiles structure and individual GeoPackages are individually accessible.
+
+## Visualization
+
+The GNOSIS visualization tools can currently visualize the individual CDB X/GeoPackage elevation and imagery directly.
+Like for the server however the split geopackages are not yet unified as a single data source.
+Accessing and visualizing the 3D models from the GeoPackage tables remains to be implemented.
+
+Screenshots of visualization of the intermediate GNOSIS data store used to generate the CDB X using the same tiling scheme follow.
+Part of this effort was accomplished during the [OGC Interoperable Simulation and Gaming Sprint](https://www.ogc.org/projects/initiatives/isg-sprint).
+
+In addition to the San Diego CDB dataset, worldwide elevation data from [Viewfinder Panoramas](http://viewfinderpanoramas.org/) by Jonathan de Ferranti and imagery from NASA Visible Earth’s [Blue Marble](https://earthobservatory.nasa.gov/features/BlueMarble) are used outside of the extent covered by the San Diego dataset.
+
+![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/SanDiego1.jpg)
+*San Diego CDB data visualized in Ecere’s GNOSIS Cartographer (cape)*
+
+![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/SanDiego2.jpg)
+*San Diego CDB data visualized in Ecere’s GNOSIS Cartographer (hotels and palm trees)*
+
+![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/SanDiego4.jpg)
+*San Diego CDB data visualized in Ecere’s GNOSIS Cartographer (skyscrapers)*
+
+![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/SanDiego5.jpg)
+*San Diego CDB data visualized in Ecere’s GNOSIS Cartographer (Coronado bridge)*
+
+![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/SanDiego11.jpg)
+*San Diego CDB data visualized in Ecere’s GNOSIS Cartographer (airstrip)*
+
+![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/SanDiego15.jpg)
+*San Diego CDB data visualized in Ecere’s GNOSIS Cartographer (high above, showing 3D globe)*
+
+This last image features ESA Gaia’s Sky in colour (Gaia Data Processing and Analysis Consortium (DPAC); A. Moitinho / A. F. Silva / M. Barros / C. Barata, University of Lisbon, Portugal; H. Savietto, Fork Research, Portugal.) CC BY SA 3.0.
+
+## Cesium JS / 3D Tiles demo
+
+![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/CesiumSanDiego3.jpg)
+*CesiumJS Client accessing San Diego CDB data as 3D Tiles from Ecere’s GNOSIS Map Server (Petco Park)*
+
+The following JavaScript code, which can simply be copied to the [Cesium Sand Castle](https://sandcastle.cesium.com/), can be used to visualize the data as 3D Tiles. It sets up the buildings, trees as well as the Coronado Bridge, together with the Cesium world terrain. This now includes textures, and issues. One limitation is that the generated tileset is still missing multiple level of details, therefore visualizing a large area will be quite slow.
+
+```js
+var worldTerrain = Cesium.createWorldTerrain({ requestWaterMask: true, requestVertexNormals: true });
+var viewer = new Cesium.Viewer("cesiumContainer", { terrainProvider: worldTerrain });
+var scene = viewer.scene;
+var trees = scene.primitives.add(new Cesium.Cesium3DTileset(
+   { url: "https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Trees/3DTiles/tileset.json" }));
+var bridge = scene.primitives.add(new Cesium.Cesium3DTileset(
+   { url: "https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:CoronadoBridge/3DTiles/tileset.json" }));
+var buildings = scene.primitives.add(new Cesium.Cesium3DTileset(
+   { url: "https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/3DTiles/tileset.json" }));
+```
+
+This 3D Tiles distribution (for OGC API collection https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings) is currently being generated from the GNOSIS Data Store / E3D models. Support to stream as 3D Tiles straight from CDBX GeoPackages should also be achievable.
+
+# Future work
+- Support for visualizing 3D models directly from the CDB X/GeoPackages dataset in GNOSIS Cartographer client
+- Support for GNOSIS Map Server streaming 3D models directly from CDB X/GeoPackage
+- Support for unifying split GeoPackages making up the CDB X dataset as a single data source
+- Attribution per model within the single tile model. This is supported directly in E3D for triangular face-level attribution (it was clarified that glTF2 does not supports this, and extensions were considering vertex rather than face attributions).
