@@ -160,7 +160,7 @@ var buildings = scene.primitives.add(new Cesium.Cesium3DTileset(
    { url: "https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/3DTiles/tileset.json" }));
 ```
 
-This 3D Tiles distribution (for OGC API collection https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings) is currently being generated from the GNOSIS Data Store / E3D models. Support to stream as 3D Tiles straight from CDBX GeoPackages should also be achievable.
+This 3D Tiles distribution is currently being generated from the GNOSIS Data Store / E3D models. Support to stream as 3D Tiles straight from CDBX GeoPackages should also be achievable.
 
 # Future work
 - Support for visualizing 3D models directly from the CDB X/GeoPackages dataset in GNOSIS Cartographer client
