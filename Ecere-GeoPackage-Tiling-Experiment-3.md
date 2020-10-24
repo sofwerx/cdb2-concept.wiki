@@ -25,6 +25,42 @@ These attributes duplicate the CDB fields `AO1`, `SCALx`, `SCALy`, `SCALz` (and 
 For the case of points referencing the 3D models (best suited for geo-typical), those glTF files would be stored in a single 3D models table, as well as a textures table (if the models share rather than embed textures).
 The related table extension could be used to relate the `model::id` of the attributes table with the `id` of the `gpkgext_3d_models` table.
 
+The following SQL is used to create the `gpkgext_3d_models` table:
+
+```sql
+CREATE TABLE gpkgext_3d_models (
+   id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+   name TEXT NOT NULL,
+   lod INTEGER,
+   format TEXT NOT NULL,
+   model BLOB,
+   CONSTRAINT unique_models UNIQUE(name, lod, format));
+```
+
+Example `gpkgext_3d_models`:
+
+```
+id  name               lod  format  model
+--  -----------------  ---  ------  -----
+1   coniferous_tree01       glb     glTF
+2   palm_tree01             glb     glTF
+```
+
+Sample SQL table creation for attributes table referencing the 3D models:
+
+```sql
+CREATE TABLE attributes_Trees (
+   id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+   AO1 REAL, CNAM TEXT, RTAI INTEGER,
+   SCALx REAL, SCALy REAL, SCALz REAL,
+   AHGT TEXT, BBH REAL, BBL REAL, BBW REAL, BSR REAL,
+   CMIX INTEGER, FACC TEXT, FSC INTEGER, HGT REAL,
+   MODL TEXT,
+   `model::id` INTEGER,
+   `model::yaw` REAL,
+   `model::scale` REAL)
+```
+
 ## B) Batched 3D models as tile payload
 
 In this approach, a single model covers a whole tile, batching all 3D models from the data layer found within that tile, and is stored in a tiles table much like raster or vector tiles (as a glTF blob in the `tile_data` field). This approach works best for geo-specific models.
@@ -80,7 +116,7 @@ For all of these tables, the `extension_name` is configured to be `ecere_3d_mode
 The tables registered with this extension are: 
 
 - `gpkgext_3d_models` (only used for the reference points approach A)
-- the individual tiles tables for batched 3D models for approach B)
+- the individual tiles tables for batched 3D models (only used for approach B)
 - `gpkgext_textures` for shared textures
 
 ## Data results
