@@ -218,7 +218,7 @@ Partial dataset containing a subset of the dataset:
 
 ### Single GeoPackage
 
-This one GeoPackage containing the whole San Diego CDB data (excluding Blue Marble and batched 3D models):
+This one GeoPackage containing the whole San Diego CDB data (not including Blue Marble):
 
 [Complete San Diego CDB X - _cdb.json_ index](https://portal.ogc.org/files/?artifact_id=95378)
 
