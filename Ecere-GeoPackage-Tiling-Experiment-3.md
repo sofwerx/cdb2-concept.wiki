@@ -209,7 +209,7 @@ Like for the server however the split geopackages are not yet unified as a singl
 Accessing and visualizing the 3D models from the GeoPackage tables remains to be implemented.
 
 Screenshots of visualization of the intermediate GNOSIS data store used to generate the CDB X using the same tiling scheme follow.
-Part of this effort was accomplished during the [OGC Interoperable Simulation and Gaming Sprint](https://www.ogc.org/projects/initiatives/isg-sprint). A https://www.youtube.com/watch?v=gyaQjqy0N8g[video] was also published.
+Part of this effort was accomplished during the [OGC Interoperable Simulation and Gaming Sprint](https://www.ogc.org/projects/initiatives/isg-sprint). A [video](https://www.youtube.com/watch?v=gyaQjqy0N8g) was also published.
 
 In addition to the San Diego CDB dataset, worldwide elevation data from [Viewfinder Panoramas](http://viewfinderpanoramas.org/) by Jonathan de Ferranti and imagery from NASA Visible Earth’s [Blue Marble](https://earthobservatory.nasa.gov/features/BlueMarble) are used outside of the extent covered by the San Diego dataset.
 
