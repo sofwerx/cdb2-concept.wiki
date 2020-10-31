@@ -2,7 +2,7 @@
 
 A series of GeoPackages of the San Diego CDB, plus a full resolution global coverage (for one particular month) of the NASA Visible Earth Blue Marble, along with an accompanying `cdb.json` can be found at:
 
-http://maps.ecere.com/CDBX/X2/SanDiegoLayers/ (11.3 GB)
+https://portal.ogc.org/index.php?m=projects&a=view&project_id=466&tab=2&artifact_id=95320 (11.3 GB)
 
 The version currently online separates layers independently, each having their own settings for LOD grouping.
 For examples vector layers are each in a single GeoPackage ("groupLOD" : 0), while imagery is grouped by 7 LODs and elevation by 6 LODs.
@@ -10,11 +10,9 @@ This is to demonstrate that a particular publisher could easily decide how best 
 
 A separate set of GeoPackages has also been produced where all layers for a particular LOD/tile have been organized together within the same GeoPackage. The cdb.json and the file listing for this is found at:
 
-http://maps.ecere.com/CDBX/X2/SanDiegoOnePackage/
+https://portal.ogc.org/index.php?m=projects&a=view&project_id=466&tab=2&artifact_id=95365
 
-Please contact me if you are interested in this version, or if you have space available where we could host a 9.3 GB .7z file for this.
-
-Both of these contain the points referencing the models (buildings and trees), but not the models / textures themselves. That will be covered in our next experiment. The San Diego 3D models are however available as 3D Tiles or binary glTF from our OGC API end-point at http://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/ and http://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Trees/ .
+Both of these contain the points referencing the models (buildings and trees), but not the models / textures themselves [as of Experiment 2]. That will be covered in our next experiment. The San Diego 3D models are however available as 3D Tiles or binary glTF from our OGC API end-point at http://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/ and http://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Trees/ .
 
 Inside the GeoPackages, all layers are tiled using the [GNOSIS Global Grid](https://maps.ecere.com/ogcapi/tileMatrixSets/GNOSISGlobalGrid) (using TMS extension -- https://gitlab.com/imagemattersllc/ogc-vtp2/-/blob/master/extensions/14-tile-matrix-set.adoc).
 The level 0 GeoPackages for BlueMarble imagery will still work e.g. in QGIS, as there is no variable widths at level 0.
@@ -65,7 +63,7 @@ var tileset = scene.primitives.add(new Cesium.Cesium3DTileset({ url: "https://ma
 
 then click "Run", and zoom in onto San Diego, you should start seeing 3D buildings. However some buildings sometimes fail to appear, which may have something to do with listing tiles which are then returned empty and considered invalid by CesiumJS.
 
-This 3D Tiles distribution (for OGC API collection https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings) is currently being generated on the fly from our GNOSIS Data Store / E3D models. No textures just yet.
+This 3D Tiles distribution (for OGC API collection https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings) is currently being generated on the fly from our GNOSIS Data Store / E3D models. No textures just yet [as of experiment 2].
 
 Once we have added the 3D models to the CDBX GeoPackage it should be possible to stream as 3D Tiles straight from that as well (the CDBX/GeoPackage, rather than this SanDiegoCDB).
 
