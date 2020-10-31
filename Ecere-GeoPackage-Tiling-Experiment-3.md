@@ -129,7 +129,7 @@ The tables registered with this extension are:
 
 [Elevation (encoded as 32-bit float GeoTIFF)](ftp://cdb-x-2020@ftp.ogc.org/Ecere/ElevationTIF.7z)
 
-[Elevation (encoded as 16-bit Paeth/LZMA GNOSIS Map Tiles)](https://portal.ogc.org/files/?artifact_id=95328)
+[Elevation (encoded as 16-bit integer Paeth/LZMA GNOSIS Map Tiles)](https://portal.ogc.org/files/?artifact_id=95328)
 
 Imagery:
 
