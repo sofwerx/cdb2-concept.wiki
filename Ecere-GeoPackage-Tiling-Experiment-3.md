@@ -123,63 +123,72 @@ The tables registered with this extension are:
 
 ### As separate layers
 
-[Top-level _cdb.json_ index](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/cdb.json)
+[Top-level _cdb.json_ index](https://portal.ogc.org/files/?artifact_id=95345)
 
-[Elevation](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/Elevation/)
+[Elevation (encoded as 16-bit integer PNG)](https://portal.ogc.org/files/?artifact_id=95352)
+
+[Elevation (encoded as 32-bit float GeoTIFF)](ftp://cdb-x-2020@ftp.ogc.org/Ecere/ElevationTIF.7z)
+
+[Elevation (encoded as 16-bit Paeth/LZMA GNOSIS Map Tiles)](https://portal.ogc.org/files/?artifact_id=95328)
 
 Imagery:
 
-[Full resolution global coverage (for one particular month) of the NASA Visible Earth Blue Marble](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/BlueMarble/)
+[Full resolution global coverage (for one particular month) of the NASA Visible Earth Blue Marble](ftp://cdb-x-2020@ftp.ogc.org/Ecere/BlueMarble.7z)
 
-[Medium resolution imagery](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/ImageryL7/)
+[Medium resolution imagery](ftp://cdb-x-2020@ftp.ogc.org/Ecere/ImageryMedium.7z)
 
-[High resolution imagery](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/ImageryL9/)
+[High resolution imagery](ftp://cdb-x-2020@ftp.ogc.org/Ecere/ImageryHigh.7z)
 
 Vector data (tiled, using Mapbox Vector Tiles):
 
-[Hydrography](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/Hydrography.gpkg)
+[Hydrography](https://portal.ogc.org/files/?artifact_id=95348)
 
-[Roads](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/Roads.gpkg)
+[Roads](https://portal.ogc.org/files/?artifact_id=95350)
+
+[Airport Lights](https://portal.ogc.org/files/?artifact_id=95346)
 
 Vector data (tiled, using GNOSIS Map Tiles):
 
-[Hydrography]()
+[Hydrography](https://portal.ogc.org/files/?artifact_id=95330)
 
-[Roads]()
+[Roads](https://portal.ogc.org/files/?artifact_id=95331)
+
+[Airport Lights](https://portal.ogc.org/files/?artifact_id=95329)
+
 
 3D Models (reference points):
 
-[Buildings](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/Buildings.gpkg)
+[Buildings](https://portal.ogc.org/files/?artifact_id=95351)
 
-[Trees](https://maps.ecere.com/CDBX/X2/SanDiegoLayers/Trees.gpkg)
+[Trees](https://portal.ogc.org/files/?artifact_id=95349)
 
-[Coronado Bridge]()
+[Coronado Bridge](https://portal.ogc.org/files/?artifact_id=95347)
 
 More compact GNOSIS Map Tiles / E3D versions of the referenced 3D models:
 
-[Buildings (GNOSIS Map Tiles / E3D)]()
+[Buildings (GNOSIS Map Tiles / E3D)](https://portal.ogc.org/files/?artifact_id=95340)
 
-[Trees (GNOSIS Map Tiles / E3D)]()
+[Trees (GNOSIS Map Tiles / E3D)](https://portal.ogc.org/files/?artifact_id=95339)
 
-[Coronado Bridge (GNOSIS Map Tiles / E3D)]()
+[Coronado Bridge (GNOSIS Map Tiles / E3D)](https://portal.ogc.org/files/?artifact_id=95338)
 
 Batched 3D Models tiles (glTF):
 
-[Buildings (glTF / batched 3D models tiles)]()
+[Buildings (glTF / batched 3D models tiles)](https://portal.ogc.org/files/?artifact_id=95337)
 
-[Trees (glTF / batched 3D models tiles)]()
+[Trees (glTF / batched 3D models tiles)](https://portal.ogc.org/files/?artifact_id=95335)
 
-[Coronado Bridge (glTF / batched 3D models tiles)]()
+[Coronado Bridge (glTF / batched 3D models tiles)](https://portal.ogc.org/files/?artifact_id=95336)
 
 ### Single GeoPackage
 
 This one GeoPackage containing the whole San Diego CDB data (excluding Blue Marble and batched 3D models):
 
-[Complete San Diego CDB X - _cdb.json_ index]()
+[Complete San Diego CDB X - _cdb.json_ index](https://portal.ogc.org/files/?artifact_id=95378)
 
-[Complete San Diego CDB X - GeoPackage]()
+[Complete San Diego CDB X - GeoPackage](ftp://cdb-x-2020@ftp.ogc.org/Ecere/SanDiego.gpkg.7z)
 
-_(Links to be added/updated after data set up on hosting space provided by OGC)_
+_(Links to be updated after available from OGC portal)_
 
 ## OGC API access demo
 
