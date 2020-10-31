@@ -212,8 +212,6 @@ This series of GeoPackage containing the whole San Diego CDB data (not including
 
 Partial dataset containing a subset of the dataset:
 
-[_cdb.json_ index](https://portal.ogc.org/files/?artifact_id=95369)
-
 [Partial dataset using an LOD grouping of 5](https://portal.ogc.org/files/?artifact_id=95370)
 
 ### Single GeoPackage
