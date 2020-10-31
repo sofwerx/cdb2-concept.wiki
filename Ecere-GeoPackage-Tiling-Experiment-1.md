@@ -34,20 +34,9 @@ We can currently visualize this CDB X/GeoPackage elevation and imagery directly 
 
 ## Cesium JS / 3D Tiles demo
 
-If you head over to https://sandcastle.cesium.com/ and copy/paste the following 4 lines of JS code:
+See [latest experiment](https://github.com/sofwerx/cdb2-concept/wiki/Ecere-GeoPackage-Tiling-Experiment-3) for CesiumJS visualization of San Diego CDB instead.
 
-```js
-var worldTerrain = Cesium.createWorldTerrain({requestWaterMask: true, requestVertexNormals: true, });
-var viewer = new Cesium.Viewer("cesiumContainer", { terrainProvider: worldTerrain });
-var scene = viewer.scene;
-var tileset = scene.primitives.add(new Cesium.Cesium3DTileset({ url: "https://maps.ecere.com/ogcapi/collections/CampPendletonCDB:Buildings/3DTiles/tileset.json" }));
-```
-
-then click "Run", and zoom in onto Camp Pendleton (it's at the height of the southern part of the northernmost of those 2 islands just west of southern California), you should start seeing 3D buildings.
-
-This 3D Tiles distribution (for OGC API collection http://maps.ecere.com/ogcapi/collections/CampPendletonCDB:Buildings) is currently being generated on the fly from our GNOSIS Data Store / E3D models. No textures just yet.
-
-Once I have added the 3D models to the CDBX GeoPackage it should be possible to stream as 3D Tiles straight from that as well (the CDBX/GeoPackage, rather than this CampPendletonCDB).
+Once implemented, streaming as 3D Tiles generation straight from CDB X should be possible as well.
 
 ## Next steps
 
