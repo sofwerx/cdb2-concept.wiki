@@ -230,7 +230,7 @@ _(Links to be updated after available from OGC portal)_
 
 At this address: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB
 
-the San Diego CDB data from the GNOSIS data store can be access directly through the GNOSIS Map Server, including rendering maps, downloading coverages, accessing as tiles in different tiling schemes, accessing individual vector features, retrieving them as (re-merged) GeoJSON, visualizing them on GeoJSON.io and so on.
+the San Diego CDB data from the GNOSIS data store can be accessed directly through the GNOSIS Map Server, including rendering maps, downloading coverages, accessing as tiles in different tiling schemes, accessing individual vector features, retrieving them as (re-merged) GeoJSON, visualizing them on GeoJSON.io and so on.
 To some extent, this demonstrates that even though the data is tiled, this layout actually supports a wide range of use cases.
 
 At this address: https://maps.ecere.com/ogcapi/collections/SanDiegoLayers
