@@ -172,6 +172,20 @@ More compact GNOSIS Map Tiles / E3D versions of the referenced 3D models:
 
 [Coronado Bridge (GNOSIS Map Tiles / E3D)](https://portal.ogc.org/files/?artifact_id=95338)
 
+Different grouping of LODs (glTF):
+
+[Buildings grouped by 4 LODs](https://portal.ogc.org/files/?artifact_id=95344)
+
+[Buildings grouped by 5 LODs](https://portal.ogc.org/files/?artifact_id=95343)
+
+[Buildings grouped by 7 LODs](https://portal.ogc.org/files/?artifact_id=95342)
+
+NOTE: Except for the directory / filename naming, the 7 LODs buildings are equivalent to 6 LODs since there are only 6 LODs of buildings in the dataset.
+
+[Trees grouped by 6 LODs](https://portal.ogc.org/files/?artifact_id=95341)
+
+NOTE: Except for the directory / filename naming, the 6 LODs trees are equivalent to any other LOD groupings, since there is only 1 LOD of trees in the dataset.
+
 Batched 3D Models tiles (glTF):
 
 [Buildings (glTF / batched 3D models tiles)](https://portal.ogc.org/files/?artifact_id=95337)
@@ -180,6 +194,28 @@ Batched 3D Models tiles (glTF):
 
 [Coronado Bridge (glTF / batched 3D models tiles)](https://portal.ogc.org/files/?artifact_id=95336)
 
+Batched 3D Models tiles (E3D):
+
+[Buildings (E3D / batched 3D models tiles)](https://portal.ogc.org/files/?artifact_id=95334)
+
+[Trees (E3D / batched 3D models tiles)](https://portal.ogc.org/files/?artifact_id=95333)
+
+[Coronado Bridge (E3D / batched 3D models tiles)](https://portal.ogc.org/files/?artifact_id=95332)
+
+### Data layers packaged together (tiles grouped in multiple GeoPackages)
+
+This series of GeoPackage containing the whole San Diego CDB data (not including Blue Marble):
+
+[_cdb.json_ index](https://portal.ogc.org/files/?artifact_id=95366)
+
+[One package using an LOD grouping of 5](ftp://cdb-x-2020@ftp.ogc.org/Ecere/SanDiego.7z)
+
+Partial dataset containing a subset of the dataset:
+
+[_cdb.json_ index](https://portal.ogc.org/files/?artifact_id=95369)
+
+[Partial dataset using an LOD grouping of 5](https://portal.ogc.org/files/?artifact_id=95370)
+
 ### Single GeoPackage
 
 This one GeoPackage containing the whole San Diego CDB data (excluding Blue Marble and batched 3D models):
@@ -187,6 +223,8 @@ This one GeoPackage containing the whole San Diego CDB data (excluding Blue Marb
 [Complete San Diego CDB X - _cdb.json_ index](https://portal.ogc.org/files/?artifact_id=95378)
 
 [Complete San Diego CDB X - GeoPackage](ftp://cdb-x-2020@ftp.ogc.org/Ecere/SanDiego.gpkg.7z)
+
+[Complete San Diego CDB X - GeoPackage using GNOSIS Map Tiles and E3D Models](ftp://cdb-x-2020@ftp.ogc.org/Ecere/SanDiego.gpkg)
 
 _(Links to be updated after available from OGC portal)_
 
