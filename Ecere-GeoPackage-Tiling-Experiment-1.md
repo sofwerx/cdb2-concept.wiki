@@ -21,9 +21,9 @@ For the geo-specific / one glTF for the whole tile, the glTF could potentially b
 
 ## OGC API access demo
 
-At this address: https://maps.ecere.com/ogcapi/collections/CDBX:X1:CampPendletonX1.gpkg
+See [latest experiment](https://github.com/sofwerx/cdb2-concept/wiki/Ecere-GeoPackage-Tiling-Experiment-3) for OGC API access of San Diego CDB X instead.
 
-You can directly access this CDB X Experiment #1 GeoPackage through our GNOSIS Map Server, including rendering maps, downloading coverages, accessing as tiles in different tiling schemes, accessing individual vector features, retrieving them as (re-merged) GeoJSON, visualizing them on GeoJSON.io and so on.
+You can directly access the CDB X GeoPackage through our GNOSIS Map Server, including rendering maps, downloading coverages, accessing as tiles in different tiling schemes, accessing individual vector features, retrieving them as (re-merged) GeoJSON, visualizing them on GeoJSON.io and so on.
 To some extent, this demonstrates that even though the data is tiled, this layout actually supports a wide range of use cases.
 
 ## Visualization
