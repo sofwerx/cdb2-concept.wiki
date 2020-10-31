@@ -210,7 +210,7 @@ This series of GeoPackage containing the whole San Diego CDB data (not including
 
 [One package using an LOD grouping of 5](ftp://cdb-x-2020@ftp.ogc.org/Ecere/SanDiego.7z)
 
-Partial dataset containing a subset of the dataset:
+Partial dataset (subset of overall extent):
 
 [Partial dataset using an LOD grouping of 5](https://portal.ogc.org/files/?artifact_id=95370)
 
