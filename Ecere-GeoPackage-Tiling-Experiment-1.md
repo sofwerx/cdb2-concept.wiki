@@ -1,10 +1,8 @@
 # CDB X Tiling/GeoPackage Experiment #1 (Ecere)
 
-#### NOTE: The Camp Pendleton OGC API end-point and CDB X GeoPackages were put offline due to redistribution limitations of the data. Please see Experiment 2 using San Diego CDB data instead.
+#### NOTE: The Camp Pendleton OGC API end-point and CDB X GeoPackages were put offline due to redistribution limitations of the data. Please see Experiment 2 using San Diego CDB data instead. See [latest experiment](https://github.com/sofwerx/cdb2-concept/wiki/Ecere-GeoPackage-Tiling-Experiment-3) for final results using San Diego CDB instead.
 
-A 1.4 GB GeoPackage of the Camp Pendleton sample CDB from Presagis (originally used in OGC Testbed 13), along with an accompanying `cdb.json` can be found at:
-
-http://maps.ecere.com/CDBX/X1/
+A 1.4 GB GeoPackage of the Camp Pendleton sample CDB from Presagis (originally used in OGC Testbed 13), along with an accompanying `cdb.json` was produced during Experiment 1.
 
 This first experiment is set up in a single package / "null grouping" mode, i.e. everything stuffed into a single GeoPackage.
 Potentially even the cdb.json could be included inside as metadata (using metadata extension) to make this very portable.
