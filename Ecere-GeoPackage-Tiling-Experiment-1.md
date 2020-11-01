@@ -15,7 +15,6 @@ The vector tiles extensions are used for this ( https://gitlab.com/imagemattersl
 I am planning to add the 3D models in the next experiments -- for geo-specific, both one glTF for a whole tile, as well as individual models to be referenced by the points.
 
 For the case of points referencing the 3D models (best suited for geo-typical), those glTF files would be stored in a single 3D models table, as well as a textures table (if the models share rather than embed textures).
-The related table extension would be used to relate the features attributes.
 
 For the geo-specific / one glTF for the whole tile, the glTF could potentially be stored in a tiles table instead, and the models constituting the payload (much like raster or vector tiles).
 
@@ -41,7 +40,7 @@ Once implemented, streaming as 3D Tiles generation straight from CDB X should be
 ## Next steps
 
 - Support for splitting in multiple GeoPackages with LoD grouping
-- A table for storing glTF models, for referenced 3D models (either only for geo-typical trees, or even the geo-specific buildings as well), and using Related tables extensions to relate the models table to other tables
+- A table for storing glTF models, for referenced 3D models (either only for geo-typical trees, or even the geo-specific buildings as well).
 - Single glTF models covering a whole tile for geo-specific models
 - Export similar GeoPackages for San Diego CDB
 - Attribution per model within the single tile model. We support this directly in E3D, and I wonder whether glTF2 supports this.
