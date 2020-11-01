@@ -274,7 +274,7 @@ This last image features ESA Gaia’s Sky in colour (Gaia Data Processing and An
 ![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/CesiumSanDiego3.jpg)
 *CesiumJS Client accessing San Diego CDB data as 3D Tiles from Ecere’s GNOSIS Map Server (Petco Park)*
 
-The following JavaScript code, which can simply be copied to the [Cesium Sand Castle](https://sandcastle.cesium.com/), can be used to visualize the data as 3D Tiles. It sets up the buildings, trees as well as the Coronado Bridge, together with the Cesium world terrain. This now includes textures, and issues. One limitation is that the generated tileset is still missing multiple level of details, therefore visualizing a large area will be quite slow.
+The following JavaScript code, which can simply be copied to the [Cesium Sand Castle](https://sandcastle.cesium.com/), can be used to visualize the data as 3D Tiles. It sets up the buildings, trees as well as the Coronado Bridge, together with the Cesium world terrain. This now includes textures. One limitation is that the generated tileset is still missing multiple level of details, therefore visualizing a large area will be quite slow.
 
 ```js
 var worldTerrain = Cesium.createWorldTerrain({ requestWaterMask: true, requestVertexNormals: true });
