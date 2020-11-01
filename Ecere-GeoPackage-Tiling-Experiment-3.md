@@ -23,7 +23,6 @@ The attributes table may also contain additional fields for scaling and orientin
 These attributes duplicate the CDB fields `AO1`, `SCALx`, `SCALy`, `SCALz` (and in a sense `MODL` as well), but are intended to be defined in a non-CDB specific manner within a generic 3D Models extension for GeoPackage.
 
 For the case of points referencing the 3D models (best suited for geo-typical), those glTF files would be stored in a single 3D models table, as well as a textures table (if the models share rather than embed textures).
-The related table extension could be used to relate the `model::id` of the attributes table with the `id` of the `gpkgext_3d_models` table.
 
 The following SQL is used to create the `gpkgext_3d_models` table:
 
