@@ -31,7 +31,7 @@ E3D: Ecere 3D Models (http://docs.opengeospatial.org/per/18-025.html#E3DSpecs[sp
 
 [cols=",,,,",]
 |===
-|*Data / Link*                                                   |*LOD Grouping* |*Coverage Encoding* |*Uncompressed size* |*Compressed Size*
+|*Data / Link*                                               |*LOD Grouping* |*Coverage Encoding* |*Uncompressed size* |*Compressed Size*
 |https://portal.ogc.org/files/?artifact_id=95352[Elevation]    |6 |PNG / 16-bit integer |483 MiB |472 MiB
 |https://portal.ogc.org/files/?artifact_id=95328[Elevation]    |6 |GMT / 16-bit integer |370.8 MiB |365.2 MiB
 |ftp://cdb-x-2020@ftp.ogc.org/Ecere/ElevationTIF.7z[Elevation] |6 |GeoTIFF / 32-bit float |1.4 GiB |1.3 GiB
@@ -41,7 +41,8 @@ E3D: Ecere 3D Models (http://docs.opengeospatial.org/per/18-025.html#E3DSpecs[sp
 
 [cols=",,,,",]
 |===
-|*Data / Link*                                                   |*LOD Grouping* |*Imagery Encoding* |*Uncompressed size* |*Compressed Size*|ftp://cdb-x-2020@ftp.ogc.org/Ecere/BlueMarble.7z[Blue Marble] |7 |JPEG |1.6 GiB |1.4 GiB
+|*Data / Link*                                         |*LOD Grouping* |*Imagery Encoding* |*Uncompressed size* |*Compressed Size*
+|ftp://cdb-x-2020@ftp.ogc.org/Ecere/BlueMarble.7z[Blue Marble] |7 |JPEG |1.6 GiB |1.4 GiB
 |ftp://cdb-x-2020@ftp.ogc.org/Ecere/ImageryMedium.7z[Imagery (Medium)] |7 |JPEG |4.9 GiB |4.7 GiB
 |ftp://cdb-x-2020@ftp.ogc.org/Ecere/ImageryHigh.7z[Imagery (High)] |7 |JPEG |4.5 GiB |4.3 GiB
 |===
@@ -50,7 +51,7 @@ E3D: Ecere 3D Models (http://docs.opengeospatial.org/per/18-025.html#E3DSpecs[sp
 
 [cols=",,,,",]
 |===
-|*Data / Link*                                                |*LOD Grouping* |*Vector Encoding* |*Uncompressed size* |*Compressed 
+|*Data / Link*                                                |*LOD Grouping* |*Vector Encoding* |*Uncompressed size* |*Compressed Size*
 |https://portal.ogc.org/files/?artifact_id=95348[Hydrography] |Single File |Mapbox Vector Tiles |424 KiB |
 |https://portal.ogc.org/files/?artifact_id=95350[Roads] |Single File |Mapbox Vector Tiles |69.1 MiB |17.6 MiB
 |https://portal.ogc.org/files/?artifact_id=95346[Airport Lights] |Single File |Mapbox Vector Tiles |144 KiB |
@@ -64,7 +65,7 @@ E3D: Ecere 3D Models (http://docs.opengeospatial.org/per/18-025.html#E3DSpecs[sp
 
 [cols=",,,,,",]
 |===
-|*Data / Link*                                                |*LOD Grouping* |*Models Encoding* |*Vector Encoding* |*Uncompressed size* |*Compressed Size*
+|*Data / Link*                              |*LOD Grouping* |*Models Encoding* |*Vector Encoding* |*Uncompressed size* |*Compressed Size*
 |https://portal.ogc.org/files/?artifact_id=95351[Buildings] |Single File |Binary glTF |Mapbox Vector Tiles |2.9 GiB |321.3 MiB
 |https://portal.ogc.org/files/?artifact_id=95349[Trees] |Single File |Binary glTF |Mapbox Vector Tiles |2 MiB |
 |https://portal.ogc.org/files/?artifact_id=95347[Coronado Bridge] |Single File |Binary glTF |Mapbox Vector Tiles |272 KiB |
