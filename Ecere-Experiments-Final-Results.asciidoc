@@ -64,7 +64,7 @@ E3D: Ecere 3D Models (http://docs.opengeospatial.org/per/18-025.html#E3DSpecs[sp
 
 [cols=",,,,,",]
 |===
-|*Data / Link*                                                |*LOD Grouping* |*Nideks Encoding* |*Vector Encoding* |*Uncompressed size* |*Compressed Size*
+|*Data / Link*                                                |*LOD Grouping* |*Models Encoding* |*Vector Encoding* |*Uncompressed size* |*Compressed Size*
 |https://portal.ogc.org/files/?artifact_id=95351[Buildings] |Single File |Binary glTF |Mapbox Vector Tiles |2.9 GiB |321.3 MiB
 |https://portal.ogc.org/files/?artifact_id=95349[Trees] |Single File |Binary glTF |Mapbox Vector Tiles |2 MiB |
 |https://portal.ogc.org/files/?artifact_id=95347[Coronado Bridge] |Single File |Binary glTF |Mapbox Vector Tiles |272 KiB |
@@ -81,7 +81,7 @@ E3D: Ecere 3D Models (http://docs.opengeospatial.org/per/18-025.html#E3DSpecs[sp
 
 [cols=",,,,,",]
 |===
-|*Data / Link*                                |*LOD Grouping* |*Nideks Encoding* |*Vector Encoding* |*Uncompressed size* |*Compressed Size*
+|*Data / Link*                                |*LOD Grouping* |*Models Encoding* |*Vector Encoding* |*Uncompressed size* |*Compressed Size*
 |https://portal.ogc.org/files/?artifact_id=95337[Buildings] |Single File |Binary glTF |Mapbox Vector Tiles |3.9 GiB |512.4 MiB
 |https://portal.ogc.org/files/?artifact_id=95335[Trees] |Single File |Binary glTF |Mapbox Vector Tiles |91 MiB |2.3 MiB
 |https://portal.ogc.org/files/?artifact_id=95336[Coronado Bridge] |Single File |Binary glTF |Mapbox Vector Tiles |576 KiB |
