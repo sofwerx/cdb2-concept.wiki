@@ -249,21 +249,27 @@ Part of this effort was accomplished during the [OGC Interoperable Simulation an
 In addition to the San Diego CDB dataset, worldwide elevation data from [Viewfinder Panoramas](http://viewfinderpanoramas.org/) by Jonathan de Ferranti and imagery from NASA Visible Earth’s [Blue Marble](https://earthobservatory.nasa.gov/features/BlueMarble) are used outside of the extent covered by the San Diego dataset.
 
 ![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/SanDiego1.jpg)
+
 *San Diego CDB data visualized in Ecere’s GNOSIS Cartographer (cape)*
 
 ![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/SanDiego2.jpg)
+
 *San Diego CDB data visualized in Ecere’s GNOSIS Cartographer (hotels and palm trees)*
 
 ![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/SanDiego4.jpg)
+
 *San Diego CDB data visualized in Ecere’s GNOSIS Cartographer (skyscrapers)*
 
 ![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/SanDiego5.jpg)
+
 *San Diego CDB data visualized in Ecere’s GNOSIS Cartographer (Coronado bridge)*
 
 ![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/SanDiego11.jpg)
+
 *San Diego CDB data visualized in Ecere’s GNOSIS Cartographer (airstrip)*
 
 ![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/SanDiego15.jpg)
+
 *San Diego CDB data visualized in Ecere’s GNOSIS Cartographer (high above, showing 3D globe)*
 
 This last image features ESA Gaia’s Sky in colour (Gaia Data Processing and Analysis Consortium (DPAC); A. Moitinho / A. F. Silva / M. Barros / C. Barata, University of Lisbon, Portugal; H. Savietto, Fork Research, Portugal.) CC BY SA 3.0.
@@ -271,6 +277,7 @@ This last image features ESA Gaia’s Sky in colour (Gaia Data Processing and An
 ## Cesium JS / 3D Tiles demo
 
 ![](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/raw/master/Sprint%20Report/images/Ecere/CesiumSanDiego3.jpg)
+
 *CesiumJS Client accessing San Diego CDB data as 3D Tiles from Ecere’s GNOSIS Map Server (Petco Park)*
 
 The following JavaScript code, which can simply be copied to the [Cesium Sand Castle](https://sandcastle.cesium.com/), can be used to visualize the data as 3D Tiles. It sets up the buildings, trees as well as the Coronado Bridge, together with the Cesium world terrain. This now includes textures. One limitation is that the generated tileset is still missing multiple level of details, therefore visualizing a large area will be quite slow.
