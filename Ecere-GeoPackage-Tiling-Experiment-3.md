@@ -120,23 +120,47 @@ The tables registered with this extension are:
 
 ## Data results
 
+### Single GeoPackage
+
+This one GeoPackage containing the whole San Diego CDB data (not including Blue Marble):
+
+[Complete San Diego CDB X - _cdb.json_ index](https://portal.ogc.org/files/?artifact_id=95378)
+
+[Complete San Diego CDB X - GeoPackage](https://data.ogc.org/2020/11/SanDiego.gpkg.7z)
+
+[Complete San Diego CDB X - GeoPackage using GNOSIS Map Tiles and E3D Models](https://data.ogc.org/2020/11/SanDiego.gpkg)
+
+_(Links to be updated after available from OGC portal)_
+
+### Data layers packaged together (tiles grouped in multiple GeoPackages)
+
+This series of GeoPackage containing the whole San Diego CDB data (not including Blue Marble):
+
+[_cdb.json_ index](https://portal.ogc.org/files/?artifact_id=95366)
+
+[One package using an LOD grouping of 5](https://data.ogc.org/2020/11/SanDiego.7z)
+
+Partial dataset (subset of overall extent):
+
+[Partial dataset using an LOD grouping of 5](https://portal.ogc.org/files/?artifact_id=95370)
+
 ### As separate layers
 
 [Top-level _cdb.json_ index](https://portal.ogc.org/files/?artifact_id=95345)
 
 [Elevation (encoded as 16-bit integer PNG)](https://portal.ogc.org/files/?artifact_id=95352)
 
-[Elevation (encoded as 32-bit float GeoTIFF)](ftp://cdb-x-2020@ftp.ogc.org/Ecere/ElevationTIF.7z)
+[Elevation (encoded as 32-bit float GeoTIFF)](https://data.ogc.org/2020/11/ElevationTIF.7z)
 
 [Elevation (encoded as 16-bit integer Paeth/LZMA GNOSIS Map Tiles)](https://portal.ogc.org/files/?artifact_id=95328)
 
 Imagery:
 
-[Full resolution global coverage (for one particular month) of the NASA Visible Earth Blue Marble](ftp://cdb-x-2020@ftp.ogc.org/Ecere/BlueMarble.7z)
+[Full resolution global coverage (for one particular month) of the NASA Visible Earth Blue Marble](https://data.ogc.org/2020/11/BlueMarble.7z)
 
-[Medium resolution imagery](ftp://cdb-x-2020@ftp.ogc.org/Ecere/ImageryMedium.7z)
+[Medium resolution imagery](https://data.ogc.org/2020/11/ImageryMedium.7z)
 
-[High resolution imagery](ftp://cdb-x-2020@ftp.ogc.org/Ecere/ImageryHigh.7z)
+[High resolution imagery](https://data.ogc.org/2020/11/ImageryHigh.7z)
 
 Vector data (tiled, using Mapbox Vector Tiles):
 
@@ -200,30 +224,6 @@ Batched 3D Models tiles (E3D):
 [Trees (E3D / batched 3D models tiles)](https://portal.ogc.org/files/?artifact_id=95333)
 
 [Coronado Bridge (E3D / batched 3D models tiles)](https://portal.ogc.org/files/?artifact_id=95332)
-
-### Data layers packaged together (tiles grouped in multiple GeoPackages)
-
-This series of GeoPackage containing the whole San Diego CDB data (not including Blue Marble):
-
-[_cdb.json_ index](https://portal.ogc.org/files/?artifact_id=95366)
-
-[One package using an LOD grouping of 5](ftp://cdb-x-2020@ftp.ogc.org/Ecere/SanDiego.7z)
-
-Partial dataset (subset of overall extent):
-
-[Partial dataset using an LOD grouping of 5](https://portal.ogc.org/files/?artifact_id=95370)
-
-### Single GeoPackage
-
-This one GeoPackage containing the whole San Diego CDB data (not including Blue Marble):
-
-[Complete San Diego CDB X - _cdb.json_ index](https://portal.ogc.org/files/?artifact_id=95378)
-
-[Complete San Diego CDB X - GeoPackage](ftp://cdb-x-2020@ftp.ogc.org/Ecere/SanDiego.gpkg.7z)
-
-[Complete San Diego CDB X - GeoPackage using GNOSIS Map Tiles and E3D Models](ftp://cdb-x-2020@ftp.ogc.org/Ecere/SanDiego.gpkg)
-
-_(Links to be updated after available from OGC portal)_
 
 ## OGC API access demo
 
